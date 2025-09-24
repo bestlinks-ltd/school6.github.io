@@ -1,0 +1,265 @@
+{\rtf1\ansi\ansicpg932\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 /* \uc0\u12522 \u12475 \u12483 \u12488 CSS */\
+* \{\
+    margin: 0;\
+    padding: 0;\
+    box-sizing: border-box;\
+\}\
+\
+body \{\
+    font-family: 'Noto Sans JP', sans-serif;\
+    line-height: 1.6;\
+    color: #333;\
+    background-color: #f4f4f4;\
+\}\
+\
+.container \{\
+    max-width: 1000px;\
+    margin: 0 auto;\
+    padding: 20px;\
+\}\
+\
+/* \uc0\u12504 \u12483 \u12480 \u12540 \u12539 \u12501 \u12449 \u12540 \u12473 \u12488 \u12499 \u12517 \u12540  */\
+.hero \{\
+    background-image: url('https://placehold.jp/1440x800.png'); /* \uc0\u23455 \u38555 \u12398 \u32972 \u26223 \u30011 \u20687 URL\u12395 \u32622 \u12365 \u25563 \u12360 \u12390 \u12367 \u12384 \u12373 \u12356  */\
+    background-size: cover;\
+    background-position: center;\
+    color: white;\
+    text-align: center;\
+    padding: 150px 20px;\
+    position: relative;\
+\}\
+\
+.hero::after \{\
+    content: '';\
+    position: absolute;\
+    top: 0;\
+    left: 0;\
+    width: 100%;\
+    height: 100%;\
+    background-color: rgba(0, 0, 0, 0.5);\
+\}\
+\
+.hero-content \{\
+    position: relative;\
+    z-index: 2;\
+\}\
+\
+.hero h1 \{\
+    font-size: 2.8rem;\
+    margin-bottom: 20px;\
+\}\
+\
+.hero p \{\
+    font-size: 1.3rem;\
+    margin-bottom: 40px;\
+\}\
+\
+.cta-buttons .cta-btn \{\
+    display: inline-block;\
+    padding: 15px 30px;\
+    font-weight: bold;\
+    text-decoration: none;\
+    border-radius: 50px;\
+    transition: all 0.3s ease;\
+    margin: 0 10px;\
+\}\
+\
+.primary-btn \{\
+    background-color: #ff6600;\
+    color: white;\
+\}\
+\
+.secondary-btn \{\
+    background-color: transparent;\
+    border: 2px solid white;\
+    color: white;\
+\}\
+\
+.primary-btn:hover \{\
+    background-color: #e65c00;\
+\}\
+\
+.secondary-btn:hover \{\
+    background-color: white;\
+    color: #333;\
+\}\
+\
+/* \uc0\u36027 \u29992 \u27604 \u36611 \u12475 \u12463 \u12471 \u12519 \u12531  */\
+.comparison, .plans, .features, .contact \{\
+    padding: 80px 0;\
+    text-align: center;\
+\}\
+\
+h2 \{\
+    font-size: 2rem;\
+    font-weight: bold;\
+    margin-bottom: 40px;\
+\}\
+\
+.comparison table \{\
+    width: 100%;\
+    border-collapse: collapse;\
+    margin-top: 20px;\
+    background-color: #fff;\
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);\
+\}\
+\
+.comparison th, .comparison td \{\
+    padding: 15px;\
+    border: 1px solid #ddd;\
+\}\
+\
+.comparison th \{\
+    background-color: #ff6600;\
+    color: white;\
+    text-align: left;\
+\}\
+\
+.comparison td \{\
+    text-align: left;\
+\}\
+\
+/* \uc0\u12503 \u12521 \u12531 \u35443 \u32048 \u12475 \u12463 \u12471 \u12519 \u12531  */\
+.plans \{\
+    background-color: #fff;\
+\}\
+\
+.plan-cards \{\
+    display: flex;\
+    justify-content: center;\
+    gap: 30px;\
+    flex-wrap: wrap;\
+\}\
+\
+.plan-card \{\
+    background-color: #f9f9f9;\
+    padding: 40px;\
+    border-radius: 10px;\
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);\
+    width: 45%;\
+    min-width: 300px;\
+    text-align: left;\
+\}\
+\
+.plan-card h3 \{\
+    font-size: 1.5rem;\
+    margin-bottom: 10px;\
+    color: #ff6600;\
+\}\
+\
+.plan-card .price \{\
+    font-size: 2rem;\
+    font-weight: bold;\
+    color: #333;\
+    margin-bottom: 20px;\
+\}\
+\
+.plan-card .price span \{\
+    font-size: 3rem;\
+    color: #ff6600;\
+\}\
+\
+.plan-card ul \{\
+    list-style-type: none;\
+    margin-bottom: 30px;\
+\}\
+\
+.plan-card li \{\
+    margin-bottom: 10px;\
+    position: relative;\
+    padding-left: 25px;\
+\}\
+\
+.plan-card li::before \{\
+    content: '\uc0\u10003 ';\
+    position: absolute;\
+    left: 0;\
+    color: #ff6600;\
+\}\
+\
+.plan-card .plan-cta \{\
+    display: block;\
+    width: 100%;\
+    padding: 15px;\
+    text-align: center;\
+    background-color: #ff6600;\
+    color: white;\
+    font-weight: bold;\
+    text-decoration: none;\
+    border-radius: 5px;\
+    transition: background-color 0.3s ease;\
+\}\
+\
+.plan-card .plan-cta:hover \{\
+    background-color: #e65c00;\
+\}\
+\
+/* \uc0\u29305 \u24500 \u12475 \u12463 \u12471 \u12519 \u12531  */\
+.features \{\
+    background-color: #fff;\
+\}\
+.feature-list \{\
+    display: flex;\
+    justify-content: center;\
+    flex-wrap: wrap;\
+    gap: 30px;\
+\}\
+\
+.feature-item \{\
+    background-color: #f9f9f9;\
+    padding: 30px;\
+    border-radius: 10px;\
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);\
+    width: 30%;\
+    min-width: 280px;\
+    text-align: left;\
+\}\
+\
+.feature-item h3 \{\
+    font-size: 1.2rem;\
+    margin-bottom: 10px;\
+\}\
+\
+/* \uc0\u12501 \u12483 \u12479 \u12540  */\
+footer \{\
+    text-align: center;\
+    padding: 20px;\
+    background-color: #333;\
+    color: white;\
+    margin-top: 50px;\
+\}\
+\
+/* \uc0\u12524 \u12473 \u12509 \u12531 \u12471 \u12502 \u12487 \u12470 \u12452 \u12531  */\
+@media (max-width: 768px) \{\
+    .hero h1 \{\
+        font-size: 2rem;\
+    \}\
+    \
+    .hero p \{\
+        font-size: 1rem;\
+    \}\
+\
+    .cta-buttons \{\
+        flex-direction: column;\
+        gap: 15px;\
+    \}\
+\
+    .cta-buttons .cta-btn \{\
+        width: 100%;\
+    \}\
+\
+    .plan-card \{\
+        width: 100%;\
+    \}\
+\
+    .feature-item \{\
+        width: 100%;\
+    \}\
+\}}
